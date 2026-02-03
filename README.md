@@ -57,6 +57,4 @@ Inorder traversal of Red-Black Tree:
 
 - The `BST.c` implementation does not handle duplicate values (duplicates are ignored).
 - `Red_Black_BST.c` uses a `NIL` sentinel node and prints `R` for red and `B` for black.
-- These programs are intended for educational/demonstration purposes.
-
-If you want, I can add example input files, tests, or a Makefile next.
+- These programs are intended for educational/demonstration.
